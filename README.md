@@ -2,9 +2,6 @@
 
 ### Aspiring Data Scientist | Passionate about AI, ML & Real-world Solutions
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tasneemfaisal08&theme=blue)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tasneemfaisal08&show_icons=true&theme=blue)
-
 - 🔭 I'm currently working on **Building real-world Data Science projects**
 
 - 🌱 I'm currently learning **Generative AI, Large Language Models (LLMs), and AI Agents**
@@ -17,7 +14,7 @@
 
 - 📫 How to reach me **tasneemfaisal08@gmail.com**
 
-- 📄 Know about my experiences **[https://drive.google.com/drive/folders/1fZgz1mr11pL5CqRVxBdtj-yDlET2vknn?usp=sharing](https://drive.google.com/drive/folders/1fZgz1mr11pL5CqRVxBdtj-yDlET2vknn?usp=sharing)**
+- 📄 My CV **[https://drive.google.com/drive/folders/1fZgz1mr11pL5CqRVxBdtj-yDlET2vknn?usp=sharing](https://drive.google.com/drive/folders/1fZgz1mr11pL5CqRVxBdtj-yDlET2vknn?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
