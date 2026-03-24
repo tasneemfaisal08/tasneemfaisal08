@@ -2,7 +2,8 @@
 
 ### Aspiring Data Scientist | Passionate about AI, ML & Real-world Solutions
 
-![Profile Views](https://github-readme-stats.vercel.app/api?username=tasneemfaisal08&show_icons=true&theme=blue)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tasneemfaisal08&theme=blue)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tasneemfaisal08&show_icons=true&theme=blue)
 
 - 🔭 I'm currently working on **Building real-world Data Science projects**
 
