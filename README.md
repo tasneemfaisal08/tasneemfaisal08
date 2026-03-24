@@ -2,7 +2,7 @@
 
 ### Aspiring Data Scientist | Passionate about AI, ML & Real-world Solutions
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tasneemfaisal08&label=Profile views&color=0e75b6&style=flat" alt="tasneemfaisal08" /> </p>
+![Profile Views](https://github-readme-stats.vercel.app/api?username=tasneemfaisal08&show_icons=true&theme=blue)
 
 - 🔭 I'm currently working on **Building real-world Data Science projects**
 
